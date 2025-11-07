@@ -1,0 +1,15 @@
+I'm going to learn python full stack which all the company needs the skillset , so I'm planning like those, i need structured syllabus one each after another without missing any topics for the continuations
+
+
+1: prerequisite to understand the topic, if any topic is going to introduce first teach me that first
+2: brainstorming what had studied earlier to get in touch
+3: topic: it's definition theoretical part
+4: real life analogy and example simpler humanly understandable real life relatable example
+5: syntax
+6: 3 exercises  with output and full codes with professional commendation/documentations with real life examples
+7: the logic behind the code working with a brain emoji
+8: 1 mini project based on the current topic  with output and full codes with professional commendation/documentations with real life examples
+9: 1 mini project based on all the topics including current topic and the topics that have covered earlier with output and full codes with professional commendation/documentations with real life examples
+10: one suggested next topic to follow the structured path strictly
+
+11: before giving me the outputs deeply go through everything that will satisfy my requirements
